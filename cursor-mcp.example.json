@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "肥饷数据": {
+      "command": "node",
+      "args": [
+        "C:/饷数的API大全/workbuddy-mcp/src/server.js"
+      ],
+      "env": {
+        "FEESHINE_BASE_URL": "http://service.feeshine.com",
+        "FEESHINE_API_PREFIX": "/prod-api",
+        "FEESHINE_CATALOG": "C:/饷数的API大全/workbuddy-mcp/api-catalog.json"
+      }
+    }
+  }
+}

@@ -1,0 +1,4104 @@
+{
+  "project": "feeshinedatum（饷数前端）",
+  "source": "C:\\JAVA_PROJECT\\feeshinedatum\\src\\api",
+  "generatedAt": "2026-12-01T06:43:22.010Z",
+  "auth": {
+    "header": "Authorization: Bearer <access_token>",
+    "login": {
+      "withCaptcha": "POST /auth/login",
+      "withoutCaptcha": "POST /auth/passwordToken",
+      "note": "passwordToken 为管理端调试接口，绕过图形验证码"
+    },
+    "responseEnvelope": {
+      "success": "{ code: 200, msg, data } 或 TableDataInfo { code, rows, total }",
+      "download": "blob 文件流"
+    }
+  },
+  "modules": [
+    {
+      "file": "aiCheck.js",
+      "purpose": "AI 聊天质检不合格会话与质检标签",
+      "apiCount": 3,
+      "apis": [
+        {
+          "name": "questionList",
+          "module": "aiCheck",
+          "file": "aiCheck.js",
+          "method": "GET",
+          "path": "/shinelearn/aicheck/questionlist",
+          "summary": "questionList — /shinelearn/aicheck/questionlist",
+          "purpose": "AI 聊天质检不合格会话与质检标签",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/shinelearn/aicheck/questionlist",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "tagEnabledList",
+          "module": "aiCheck",
+          "file": "aiCheck.js",
+          "method": "GET",
+          "path": "/shinelearn/aicheck_tag/enabledList",
+          "summary": "tagEnabledList — /shinelearn/aicheck_tag/enabledList",
+          "purpose": "AI 聊天质检不合格会话与质检标签",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/shinelearn/aicheck_tag/enabledList",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "tagList",
+          "module": "aiCheck",
+          "file": "aiCheck.js",
+          "method": "GET",
+          "path": "/shinelearn/aicheck_tag/list",
+          "summary": "tagList — /shinelearn/aicheck_tag/list",
+          "purpose": "AI 聊天质检不合格会话与质检标签",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/shinelearn/aicheck_tag/list",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        }
+      ]
+    },
+    {
+      "file": "cacheTools.js",
+      "purpose": "报表 Redis 缓存运维（受限用户）",
+      "apiCount": 7,
+      "apis": [
+        {
+          "name": "getPolicy",
+          "module": "cacheTools",
+          "file": "cacheTools.js",
+          "method": "GET",
+          "path": "/customer/userStoreData/cache/policy",
+          "summary": "getPolicy — /customer/userStoreData/cache/policy",
+          "purpose": "报表 Redis 缓存运维（受限用户）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/userStoreData/cache/policy",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "listKeys",
+          "module": "cacheTools",
+          "file": "cacheTools.js",
+          "method": "GET",
+          "path": "/customer/userStoreData/cache/list",
+          "summary": "listKeys — /customer/userStoreData/cache/list",
+          "purpose": "报表 Redis 缓存运维（受限用户）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/userStoreData/cache/list",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "clearAll",
+          "module": "cacheTools",
+          "file": "cacheTools.js",
+          "method": "GET",
+          "path": "/customer/userStoreData/cache/clearAll",
+          "summary": "clearAll — /customer/userStoreData/cache/clearAll",
+          "purpose": "报表 Redis 缓存运维（受限用户）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/userStoreData/cache/clearAll",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "clearUserStoreData",
+          "module": "cacheTools",
+          "file": "cacheTools.js",
+          "method": "GET",
+          "path": "/customer/userStoreData/cache/clearUserStoreData",
+          "summary": "clearUserStoreData — /customer/userStoreData/cache/clearUserStoreData",
+          "purpose": "报表 Redis 缓存运维（受限用户）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/userStoreData/cache/clearUserStoreData",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "clearPlatformMeta",
+          "module": "cacheTools",
+          "file": "cacheTools.js",
+          "method": "POST",
+          "path": "/customer/userStoreData/cache/clearPlatformMeta",
+          "summary": "clearPlatformMeta — /customer/userStoreData/cache/clearPlatformMeta",
+          "purpose": "报表 Redis 缓存运维（受限用户）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "POST",
+            "path": "/customer/userStoreData/cache/clearPlatformMeta",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "clearShopRating",
+          "module": "cacheTools",
+          "file": "cacheTools.js",
+          "method": "POST",
+          "path": "/customer/userStoreData/cache/clearShopRating",
+          "summary": "clearShopRating — /customer/userStoreData/cache/clearShopRating",
+          "purpose": "报表 Redis 缓存运维（受限用户）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "POST",
+            "path": "/customer/userStoreData/cache/clearShopRating",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "clearByKey",
+          "module": "cacheTools",
+          "file": "cacheTools.js",
+          "method": "POST",
+          "path": "/customer/userStoreData/cache/clearByKey",
+          "summary": "clearByKey — /customer/userStoreData/cache/clearByKey",
+          "purpose": "报表 Redis 缓存运维（受限用户）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "POST",
+            "path": "/customer/userStoreData/cache/clearByKey",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "file": "chatMessage.js",
+      "purpose": "聊天记录查询、预警中心聊天视图",
+      "apiCount": 8,
+      "apis": [
+        {
+          "name": "listChatQuery",
+          "module": "chatMessage",
+          "file": "chatMessage.js",
+          "method": "GET",
+          "path": "/shinelearn/liaotianjilu/listQuery",
+          "summary": "listChatQuery — /shinelearn/liaotianjilu/listQuery",
+          "purpose": "聊天记录查询、预警中心聊天视图",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/shinelearn/liaotianjilu/listQuery",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "listChatQueryFast",
+          "module": "chatMessage",
+          "file": "chatMessage.js",
+          "method": "GET",
+          "path": "/shinelearn/liaotianjilu/listQueryFast",
+          "summary": "listChatQueryFast — /shinelearn/liaotianjilu/listQueryFast",
+          "purpose": "聊天记录查询、预警中心聊天视图",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/shinelearn/liaotianjilu/listQueryFast",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "listChatBuyerIndex",
+          "module": "chatMessage",
+          "file": "chatMessage.js",
+          "method": "GET",
+          "path": "/shinelearn/liaotianjilu/buyerIndex",
+          "summary": "listChatBuyerIndex — /shinelearn/liaotianjilu/buyerIndex",
+          "purpose": "聊天记录查询、预警中心聊天视图",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/shinelearn/liaotianjilu/buyerIndex",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "getChatDetail",
+          "module": "chatMessage",
+          "file": "chatMessage.js",
+          "method": "GET",
+          "path": "/shinelearn/liaotianjilu/${id}",
+          "summary": "getChatDetail — /shinelearn/liaotianjilu/${id}",
+          "purpose": "聊天记录查询、预警中心聊天视图",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/shinelearn/liaotianjilu/${id}",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "batchChatDetail",
+          "module": "chatMessage",
+          "file": "chatMessage.js",
+          "method": "GET",
+          "path": "/shinelearn/liaotianjilu/batchDetail",
+          "summary": "batchChatDetail — /shinelearn/liaotianjilu/batchDetail",
+          "purpose": "聊天记录查询、预警中心聊天视图",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/shinelearn/liaotianjilu/batchDetail",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "alertViewActiveDays",
+          "module": "chatMessage",
+          "file": "chatMessage.js",
+          "method": "POST",
+          "path": "/shinelearn/liaotianjilu/alertView/activeDays",
+          "summary": "alertViewActiveDays — /shinelearn/liaotianjilu/alertView/activeDays",
+          "purpose": "聊天记录查询、预警中心聊天视图",
+          "inputLocation": "body",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "POST",
+            "path": "/shinelearn/liaotianjilu/alertView/activeDays",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {}
+          }
+        },
+        {
+          "name": "alertViewDayChat",
+          "module": "chatMessage",
+          "file": "chatMessage.js",
+          "method": "GET",
+          "path": "/shinelearn/liaotianjilu/alertView/dayChat",
+          "summary": "alertViewDayChat — /shinelearn/liaotianjilu/alertView/dayChat",
+          "purpose": "聊天记录查询、预警中心聊天视图",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/shinelearn/liaotianjilu/alertView/dayChat",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "alertViewBuyerList",
+          "module": "chatMessage",
+          "file": "chatMessage.js",
+          "method": "GET",
+          "path": "/shinelearn/liaotianjilu/alertView/buyerList",
+          "summary": "alertViewBuyerList — /shinelearn/liaotianjilu/alertView/buyerList",
+          "purpose": "聊天记录查询、预警中心聊天视图",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/shinelearn/liaotianjilu/alertView/buyerList",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        }
+      ]
+    },
+    {
+      "file": "common.js",
+      "purpose": "公共下拉：客户/项目/店铺/平台/角色用户、权限内项目",
+      "apiCount": 10,
+      "apis": [
+        {
+          "name": "getWechatUserInformation",
+          "module": "common",
+          "file": "common.js",
+          "method": "GET",
+          "path": "/platform/wechatUser/wechatUserInformationV1",
+          "summary": "getWechatUserInformation — /platform/wechatUser/wechatUserInformationV1",
+          "purpose": "公共下拉：客户/项目/店铺/平台/角色用户、权限内项目",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/platform/wechatUser/wechatUserInformationV1",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "listProject",
+          "module": "common",
+          "file": "common.js",
+          "method": "GET",
+          "path": "/platform/project/projectOptionsFast",
+          "summary": "listProject — /platform/project/projectOptionsFast",
+          "purpose": "公共下拉：客户/项目/店铺/平台/角色用户、权限内项目",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/platform/project/projectOptionsFast",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "listShop",
+          "module": "common",
+          "file": "common.js",
+          "method": "GET",
+          "path": "/customer/userStoreData/shopOptionsFast",
+          "summary": "listShop — /customer/userStoreData/shopOptionsFast",
+          "purpose": "公共下拉：客户/项目/店铺/平台/角色用户、权限内项目",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/userStoreData/shopOptionsFast",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getUserList",
+          "module": "common",
+          "file": "common.js",
+          "method": "GET",
+          "path": "/statement/userStoreData/userList",
+          "summary": "getUserList — /statement/userStoreData/userList",
+          "purpose": "公共下拉：客户/项目/店铺/平台/角色用户、权限内项目",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/statement/userStoreData/userList",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getSupplierList",
+          "module": "common",
+          "file": "common.js",
+          "method": "GET",
+          "path": "/platform/supplier/simpleList",
+          "summary": "getSupplierList — /platform/supplier/simpleList",
+          "purpose": "公共下拉：客户/项目/店铺/平台/角色用户、权限内项目",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/platform/supplier/simpleList",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "getPlatformList",
+          "module": "common",
+          "file": "common.js",
+          "method": "GET",
+          "path": "/statement/userStoreData/platformList",
+          "summary": "getPlatformList — /statement/userStoreData/platformList",
+          "purpose": "公共下拉：客户/项目/店铺/平台/角色用户、权限内项目",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/statement/userStoreData/platformList",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getRoleUserListBatch",
+          "module": "common",
+          "file": "common.js",
+          "method": "GET",
+          "path": "/system/role/users/batch",
+          "summary": "getRoleUserListBatch — /system/role/users/batch",
+          "purpose": "公共下拉：客户/项目/店铺/平台/角色用户、权限内项目",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/system/role/users/batch",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "listAuthorizedProjectsFast",
+          "module": "common",
+          "file": "common.js",
+          "method": "POST",
+          "path": "/platform/project/listAuthorizedProjectsFast",
+          "summary": "listAuthorizedProjectsFast — /platform/project/listAuthorizedProjectsFast",
+          "purpose": "公共下拉：客户/项目/店铺/平台/角色用户、权限内项目",
+          "inputLocation": "body",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "POST",
+            "path": "/platform/project/listAuthorizedProjectsFast",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {}
+          }
+        },
+        {
+          "name": "listProjectsManagedByPm",
+          "module": "common",
+          "file": "common.js",
+          "method": "GET",
+          "path": "/platform/project/listProjectsManagedByPm",
+          "summary": "listProjectsManagedByPm — /platform/project/listProjectsManagedByPm",
+          "purpose": "公共下拉：客户/项目/店铺/平台/角色用户、权限内项目",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/platform/project/listProjectsManagedByPm",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "listProjectsAsAdmin",
+          "module": "common",
+          "file": "common.js",
+          "method": "GET",
+          "path": "/platform/project/listProjectsAsAdmin",
+          "summary": "listProjectsAsAdmin — /platform/project/listProjectsAsAdmin",
+          "purpose": "公共下拉：客户/项目/店铺/平台/角色用户、权限内项目",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/platform/project/listProjectsAsAdmin",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        }
+      ]
+    },
+    {
+      "file": "largeFileDownload.js",
+      "purpose": "大文件下载中心（OSS 预签名）",
+      "apiCount": 3,
+      "apis": [
+        {
+          "name": "wcExampleTableListPage",
+          "module": "largeFileDownload",
+          "file": "largeFileDownload.js",
+          "method": "GET",
+          "path": "/platform/wcExampleTable/listPage",
+          "summary": "wcExampleTableListPage — /platform/wcExampleTable/listPage",
+          "purpose": "大文件下载中心（OSS 预签名）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/platform/wcExampleTable/listPage",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "wcExampleTableCategories",
+          "module": "largeFileDownload",
+          "file": "largeFileDownload.js",
+          "method": "GET",
+          "path": "/platform/wcExampleTable/categories",
+          "summary": "wcExampleTableCategories — /platform/wcExampleTable/categories",
+          "purpose": "大文件下载中心（OSS 预签名）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/platform/wcExampleTable/categories",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "getOssFileUrl",
+          "module": "largeFileDownload",
+          "file": "largeFileDownload.js",
+          "method": "GET",
+          "path": "/platform/url",
+          "summary": "getOssFileUrl — /platform/url",
+          "purpose": "大文件下载中心（OSS 预签名）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/platform/url",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        }
+      ]
+    },
+    {
+      "file": "login.js",
+      "purpose": "登录鉴权：图形验证码、账号密码登录、无验证码取Token、微信扫码、用户信息",
+      "apiCount": 7,
+      "apis": [
+        {
+          "name": "getImageCode",
+          "module": "login",
+          "file": "login.js",
+          "method": "GET",
+          "path": "/code",
+          "summary": "getImageCode — /code",
+          "purpose": "登录鉴权：图形验证码、账号密码登录、微信扫码、用户信息",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/code",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "passwordToken",
+          "module": "login",
+          "file": "login.js",
+          "method": "POST",
+          "path": "/auth/passwordToken",
+          "summary": "账号密码直接取Token — /auth/passwordToken",
+          "purpose": "【鉴权】手机号/账号 + 密码直接换取 access_token，绕过图形验证码。服务 wecan-auth。网关白名单接口（无需先带 Token）。路径刻意不用 /auth/login 前缀，避免 ValidateCodeFilter 误拦。适用 MCP/脚本/管理端调试：拿到 token 后在 Header 写 Authorization: Bearer <access_token> 再调业务接口。Body 必填 username、password；可选 rememberMe（30天免登录）、loginType。成功返回 R.ok，data 含 access_token、expires_in 及用户字段（userId/userName/nickName/realName/phonenumber 等）。注意：不发 RocketMQ 上下线消息，比正式 login 更轻量。",
+          "inputLocation": "body",
+          "paramsDoc": [
+            { "name": "username", "required": true, "type": "String", "desc": "登录账号（通常为手机号）" },
+            { "name": "password", "required": true, "type": "String", "desc": "登录密码" },
+            { "name": "rememberMe", "required": false, "type": "Boolean", "desc": "是否 30 天内免登录；可选" },
+            { "name": "loginType", "required": false, "type": "Integer", "desc": "登录端类型；不传默认网页端（Feeshine）" }
+          ],
+          "returns": "R { code, msg, data: { access_token, expires_in, userId, userName, nickName, realName, phonenumber, ... } }",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "POST",
+            "path": "/auth/passwordToken",
+            "headers": {
+              "Content-Type": "application/json"
+            },
+            "body": {
+              "username": "13800138000",
+              "password": "<password>",
+              "rememberMe": false
+            }
+          }
+        },
+        {
+          "name": "login",
+          "module": "login",
+          "file": "login.js",
+          "method": "GET",
+          "path": "/auth/login",
+          "summary": "login — /auth/login",
+          "purpose": "登录鉴权：图形验证码、账号密码登录、微信扫码、用户信息",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/auth/login",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "logout",
+          "module": "login",
+          "file": "login.js",
+          "method": "GET",
+          "path": "/auth/logout",
+          "summary": "logout — /auth/logout",
+          "purpose": "登录鉴权：图形验证码、账号密码登录、微信扫码、用户信息",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/auth/logout",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "getUserInfo",
+          "module": "login",
+          "file": "login.js",
+          "method": "GET",
+          "path": "/platform/wechatUser/wechatUserInformationV1",
+          "summary": "getUserInfo — /platform/wechatUser/wechatUserInformationV1",
+          "purpose": "登录鉴权：图形验证码、账号密码登录、微信扫码、用户信息",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/platform/wechatUser/wechatUserInformationV1",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "needAppid",
+          "module": "login",
+          "file": "login.js",
+          "method": "DELETE",
+          "path": "/auth/wechatScanQRCode/appid",
+          "summary": "needAppid — /auth/wechatScanQRCode/appid",
+          "purpose": "登录鉴权：图形验证码、账号密码登录、微信扫码、用户信息",
+          "inputLocation": "body",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "DELETE",
+            "path": "/auth/wechatScanQRCode/appid",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {}
+          }
+        },
+        {
+          "name": "needCheck",
+          "module": "login",
+          "file": "login.js",
+          "method": "GET",
+          "path": "/auth/wechatScanQRCode/check",
+          "summary": "needCheck — /auth/wechatScanQRCode/check",
+          "purpose": "登录鉴权：图形验证码、账号密码登录、微信扫码、用户信息",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/auth/wechatScanQRCode/check",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        }
+      ]
+    },
+    {
+      "file": "permissionCache.js",
+      "purpose": "前台权限/微信用户缓存清理",
+      "apiCount": 2,
+      "apis": [
+        {
+          "name": "clearFrontUserCache",
+          "module": "permissionCache",
+          "file": "permissionCache.js",
+          "method": "POST",
+          "path": "/system/user/frontCache/clear",
+          "summary": "clearFrontUserCache — /system/user/frontCache/clear",
+          "purpose": "前台权限/微信用户缓存清理",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "POST",
+            "path": "/system/user/frontCache/clear",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {}
+          }
+        },
+        {
+          "name": "clearWechatUserInformationCache",
+          "module": "permissionCache",
+          "file": "permissionCache.js",
+          "method": "POST",
+          "path": "/platform/softVersion/clearWechatUserInformationCache",
+          "summary": "clearWechatUserInformationCache — /platform/softVersion/clearWechatUserInformationCache",
+          "purpose": "前台权限/微信用户缓存清理",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "POST",
+            "path": "/platform/softVersion/clearWechatUserInformationCache",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {}
+          }
+        }
+      ]
+    },
+    {
+      "file": "platformSummary.js",
+      "purpose": "平台汇总数据",
+      "apiCount": 1,
+      "apis": [
+        {
+          "name": "getPlatformSummaryData",
+          "module": "platformSummary",
+          "file": "platformSummary.js",
+          "method": "POST",
+          "path": "/statement/userStoreData/listByShop",
+          "summary": "getPlatformSummaryData — /statement/userStoreData/listByShop",
+          "purpose": "平台汇总数据",
+          "inputLocation": "body",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "POST",
+            "path": "/statement/userStoreData/listByShop",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "file": "projectWorkforce.js",
+      "purpose": "项目每日排班精简查询",
+      "apiCount": 1,
+      "apis": [
+        {
+          "name": "queryDailyShiftSlim",
+          "module": "projectWorkforce",
+          "file": "projectWorkforce.js",
+          "method": "POST",
+          "path": "/customer/projectWorkforce/queryDailyShiftSlim",
+          "summary": "queryDailyShiftSlim — /customer/projectWorkforce/queryDailyShiftSlim",
+          "purpose": "项目每日排班精简查询",
+          "inputLocation": "body",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "POST",
+            "path": "/customer/projectWorkforce/queryDailyShiftSlim",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {}
+          }
+        }
+      ]
+    },
+    {
+      "file": "reportStatsExport.js",
+      "purpose": "报表统计类 Excel 导出（日/周/月/批量接待）",
+      "apiCount": 7,
+      "apis": [
+        {
+          "name": "exportAllStoreExcelAll",
+          "module": "reportStatsExport",
+          "file": "reportStatsExport.js",
+          "method": "GET",
+          "path": "/customer/storeData/exportAllStoreExcelAll",
+          "summary": "exportAllStoreExcelAll — /customer/storeData/exportAllStoreExcelAll",
+          "purpose": "报表统计类 Excel 导出（日/周/月/批量接待）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "Blob 文件流",
+          "isDownload": true,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/storeData/exportAllStoreExcelAll",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "exportStoreWeekExcel",
+          "module": "reportStatsExport",
+          "file": "reportStatsExport.js",
+          "method": "GET",
+          "path": "/customer/storeData/exportStoreWeekExcel",
+          "summary": "exportStoreWeekExcel — /customer/storeData/exportStoreWeekExcel",
+          "purpose": "报表统计类 Excel 导出（日/周/月/批量接待）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "Blob 文件流",
+          "isDownload": true,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/storeData/exportStoreWeekExcel",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "exportStoreMonthExcel",
+          "module": "reportStatsExport",
+          "file": "reportStatsExport.js",
+          "method": "GET",
+          "path": "/customer/storeData/exportStoreMonthExcel",
+          "summary": "exportStoreMonthExcel — /customer/storeData/exportStoreMonthExcel",
+          "purpose": "报表统计类 Excel 导出（日/周/月/批量接待）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "Blob 文件流",
+          "isDownload": true,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/storeData/exportStoreMonthExcel",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "exportBatchStoreReceptionSafe",
+          "module": "reportStatsExport",
+          "file": "reportStatsExport.js",
+          "method": "GET",
+          "path": "/customer/storeData/exportBatchStoreReceptionSafe",
+          "summary": "exportBatchStoreReceptionSafe — /customer/storeData/exportBatchStoreReceptionSafe",
+          "purpose": "报表统计类 Excel 导出（日/周/月/批量接待）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "Blob 文件流",
+          "isDownload": true,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/storeData/exportBatchStoreReceptionSafe",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "exportCustomerProjectStat",
+          "module": "reportStatsExport",
+          "file": "reportStatsExport.js",
+          "method": "POST",
+          "path": "/customer/storeData/exportCustomerProjectStat",
+          "summary": "exportCustomerProjectStat — /customer/storeData/exportCustomerProjectStat",
+          "purpose": "报表统计类 Excel 导出（日/周/月/批量接待）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "Blob 文件流",
+          "isDownload": true,
+          "exampleRequest": {
+            "method": "POST",
+            "path": "/customer/storeData/exportCustomerProjectStat",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "listProjectForBatch",
+          "module": "reportStatsExport",
+          "file": "reportStatsExport.js",
+          "method": "GET",
+          "path": "/platform/project/projectOptionsFast",
+          "summary": "listProjectForBatch — /platform/project/projectOptionsFast",
+          "purpose": "报表统计类 Excel 导出（日/周/月/批量接待）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "Blob 文件流",
+          "isDownload": true,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/platform/project/projectOptionsFast",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "listProjectForBatch",
+          "module": "reportStatsExport",
+          "file": "reportStatsExport.js",
+          "method": "GET",
+          "path": "/platform/project/listAuthorizedProjectsFast",
+          "summary": "listProjectForBatch — /platform/project/listAuthorizedProjectsFast",
+          "purpose": "报表统计类 Excel 导出（日/周/月/批量接待）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/platform/project/listAuthorizedProjectsFast",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        }
+      ]
+    },
+    {
+      "file": "shopRating.js",
+      "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+      "apiCount": 28,
+      "apis": [
+        {
+          "name": "getSupplierList",
+          "module": "shopRating",
+          "file": "shopRating.js",
+          "method": "GET",
+          "path": "/platform/supplier/simpleList",
+          "summary": "getSupplierList — /platform/supplier/simpleList",
+          "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/platform/supplier/simpleList",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "getProjectList",
+          "module": "shopRating",
+          "file": "shopRating.js",
+          "method": "GET",
+          "path": "/platform/project/projectOptionsFast",
+          "summary": "getProjectList — /platform/project/projectOptionsFast",
+          "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/platform/project/projectOptionsFast",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "getPlatformList",
+          "module": "shopRating",
+          "file": "shopRating.js",
+          "method": "GET",
+          "path": "/statement/userStoreData/platformList",
+          "summary": "getPlatformList — /statement/userStoreData/platformList",
+          "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/statement/userStoreData/platformList",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getShopList",
+          "module": "shopRating",
+          "file": "shopRating.js",
+          "method": "GET",
+          "path": "/customer/userStoreData/shopOptionsFast",
+          "summary": "getShopList — /customer/userStoreData/shopOptionsFast",
+          "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/userStoreData/shopOptionsFast",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getUserList",
+          "module": "shopRating",
+          "file": "shopRating.js",
+          "method": "GET",
+          "path": "/statement/userStoreData/userList",
+          "summary": "getUserList — /statement/userStoreData/userList",
+          "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/statement/userStoreData/userList",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getOverviewData",
+          "module": "shopRating",
+          "file": "shopRating.js",
+          "method": "GET",
+          "path": "/statement/userStoreData/overviewData",
+          "summary": "getOverviewData — /statement/userStoreData/overviewData",
+          "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/statement/userStoreData/overviewData",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getCustomerDailyAggList",
+          "module": "shopRating",
+          "file": "shopRating.js",
+          "method": "POST",
+          "path": "/statement/userStoreData/customerDailyAggList",
+          "summary": "getCustomerDailyAggList — /statement/userStoreData/customerDailyAggList",
+          "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+          "inputLocation": "body",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "POST",
+            "path": "/statement/userStoreData/customerDailyAggList",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "exportCustomerData",
+          "module": "shopRating",
+          "file": "shopRating.js",
+          "method": "POST",
+          "path": "/statement/userStoreData/exportCustomerData",
+          "summary": "exportCustomerData — /statement/userStoreData/exportCustomerData",
+          "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+          "inputLocation": "body",
+          "paramsDoc": [],
+          "returns": "Blob 文件流",
+          "isDownload": true,
+          "exampleRequest": {
+            "method": "POST",
+            "path": "/statement/userStoreData/exportCustomerData",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getShopTrendData",
+          "module": "shopRating",
+          "file": "shopRating.js",
+          "method": "GET",
+          "path": "/customer/shopRatingData/getTrendData",
+          "summary": "getShopTrendData — /customer/shopRatingData/getTrendData",
+          "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/shopRatingData/getTrendData",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "getAgentList",
+          "module": "shopRating",
+          "file": "shopRating.js",
+          "method": "GET",
+          "path": "/statement/userStoreData/agentList",
+          "summary": "getAgentList — /statement/userStoreData/agentList",
+          "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/statement/userStoreData/agentList",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getWeeklySummary",
+          "module": "shopRating",
+          "file": "shopRating.js",
+          "method": "GET",
+          "path": "/statement/userStoreData/weeklySummary",
+          "summary": "getWeeklySummary — /statement/userStoreData/weeklySummary",
+          "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/statement/userStoreData/weeklySummary",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getAgentAggregatedMetrics",
+          "module": "shopRating",
+          "file": "shopRating.js",
+          "method": "POST",
+          "path": "/statement/userStoreData/agentAggregatedMetrics",
+          "summary": "getAgentAggregatedMetrics — /statement/userStoreData/agentAggregatedMetrics",
+          "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+          "inputLocation": "body",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "POST",
+            "path": "/statement/userStoreData/agentAggregatedMetrics",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getDailyDetails",
+          "module": "shopRating",
+          "file": "shopRating.js",
+          "method": "POST",
+          "path": "/statement/userStoreData/dailyDetails",
+          "summary": "getDailyDetails — /statement/userStoreData/dailyDetails",
+          "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+          "inputLocation": "body",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "POST",
+            "path": "/statement/userStoreData/dailyDetails",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getCrossAgentComparison",
+          "module": "shopRating",
+          "file": "shopRating.js",
+          "method": "GET",
+          "path": "/statement/userStoreData/crossAgentComparison",
+          "summary": "getCrossAgentComparison — /statement/userStoreData/crossAgentComparison",
+          "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/statement/userStoreData/crossAgentComparison",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getIndicatorMetadata",
+          "module": "shopRating",
+          "file": "shopRating.js",
+          "method": "GET",
+          "path": "/statement/userStoreData/indicatorMetadata",
+          "summary": "getIndicatorMetadata — /statement/userStoreData/indicatorMetadata",
+          "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/statement/userStoreData/indicatorMetadata",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getAggregatedMetricsWithDetails",
+          "module": "shopRating",
+          "file": "shopRating.js",
+          "method": "GET",
+          "path": "/statement/userStoreData/aggregatedMetricsWithDetails",
+          "summary": "getAggregatedMetricsWithDetails — /statement/userStoreData/aggregatedMetricsWithDetails",
+          "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/statement/userStoreData/aggregatedMetricsWithDetails",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getAgentShopMetrics",
+          "module": "shopRating",
+          "file": "shopRating.js",
+          "method": "GET",
+          "path": "/statement/userStoreData/agentShopMetrics",
+          "summary": "getAgentShopMetrics — /statement/userStoreData/agentShopMetrics",
+          "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/statement/userStoreData/agentShopMetrics",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getAgentGrowthAnalysis",
+          "module": "shopRating",
+          "file": "shopRating.js",
+          "method": "GET",
+          "path": "/statement/userStoreData/agentGrowthAnalysis",
+          "summary": "getAgentGrowthAnalysis — /statement/userStoreData/agentGrowthAnalysis",
+          "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/statement/userStoreData/agentGrowthAnalysis",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getUserShopList",
+          "module": "shopRating",
+          "file": "shopRating.js",
+          "method": "GET",
+          "path": "/statement/userStoreData/userShopList",
+          "summary": "getUserShopList — /statement/userStoreData/userShopList",
+          "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/statement/userStoreData/userShopList",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getAgentShopDailyDetails",
+          "module": "shopRating",
+          "file": "shopRating.js",
+          "method": "GET",
+          "path": "/statement/userStoreData/agentShopDailyDetails",
+          "summary": "getAgentShopDailyDetails — /statement/userStoreData/agentShopDailyDetails",
+          "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/statement/userStoreData/agentShopDailyDetails",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getProjectAgentPlatformRawMetrics",
+          "module": "shopRating",
+          "file": "shopRating.js",
+          "method": "GET",
+          "path": "/statement/userStoreData/projectAgentPlatformRawMetrics",
+          "summary": "getProjectAgentPlatformRawMetrics — /statement/userStoreData/projectAgentPlatformRawMetrics",
+          "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/statement/userStoreData/projectAgentPlatformRawMetrics",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "manualCheck",
+          "module": "shopRating",
+          "file": "shopRating.js",
+          "method": "GET",
+          "path": "/customer/storeData/manualCheck",
+          "summary": "manualCheck — /customer/storeData/manualCheck",
+          "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/storeData/manualCheck",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getWarningAnalysis",
+          "module": "shopRating",
+          "file": "shopRating.js",
+          "method": "GET",
+          "path": "/statement/warningTicket/analysis",
+          "summary": "getWarningAnalysis — /statement/warningTicket/analysis",
+          "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/statement/warningTicket/analysis",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "getWarningPage",
+          "module": "shopRating",
+          "file": "shopRating.js",
+          "method": "GET",
+          "path": "/statement/warningTicket/page",
+          "summary": "getWarningPage — /statement/warningTicket/page",
+          "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/statement/warningTicket/page",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "updateWarningTicketStatus",
+          "module": "shopRating",
+          "file": "shopRating.js",
+          "method": "GET",
+          "path": "/statement/warningTicket/updateStatus",
+          "summary": "updateWarningTicketStatus — /statement/warningTicket/updateStatus",
+          "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/statement/warningTicket/updateStatus",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "getLatestDataDate",
+          "module": "shopRating",
+          "file": "shopRating.js",
+          "method": "PUT",
+          "path": "/statement/userStoreData/getLatestData",
+          "summary": "getLatestDataDate — /statement/userStoreData/getLatestData",
+          "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+          "inputLocation": "body",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "PUT",
+            "path": "/statement/userStoreData/getLatestData",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getShopRatingMaxDate",
+          "module": "shopRating",
+          "file": "shopRating.js",
+          "method": "GET",
+          "path": "/customer/shopRatingData/getShopRatingMaxDate",
+          "summary": "getShopRatingMaxDate — /customer/shopRatingData/getShopRatingMaxDate",
+          "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/shopRatingData/getShopRatingMaxDate",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "exportAllStoreExcelAll",
+          "module": "shopRating",
+          "file": "shopRating.js",
+          "method": "GET",
+          "path": "/customer/storeData/exportAllStoreExcelAll",
+          "summary": "exportAllStoreExcelAll — /customer/storeData/exportAllStoreExcelAll",
+          "purpose": "店铺评分、客服对比、成长分析、周汇总（statement + 评分趋势）",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "Blob 文件流",
+          "isDownload": true,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/storeData/exportAllStoreExcelAll",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "file": "shopViolation.js",
+      "purpose": "店铺违规分析与违规标签字典",
+      "apiCount": 9,
+      "apis": [
+        {
+          "name": "list",
+          "module": "shopViolation",
+          "file": "shopViolation.js",
+          "method": "GET",
+          "path": "/vigilance/api/shop-violation/list",
+          "summary": "list — /vigilance/api/shop-violation/list",
+          "purpose": "店铺违规分析与违规标签字典",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/api/shop-violation/list",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "analysisBoard",
+          "module": "shopViolation",
+          "file": "shopViolation.js",
+          "method": "GET",
+          "path": "/vigilance/api/shop-violation/analysisBoard",
+          "summary": "analysisBoard — /vigilance/api/shop-violation/analysisBoard",
+          "purpose": "店铺违规分析与违规标签字典",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/api/shop-violation/analysisBoard",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "analysisList",
+          "module": "shopViolation",
+          "file": "shopViolation.js",
+          "method": "GET",
+          "path": "/vigilance/api/shop-violation/analysisList",
+          "summary": "analysisList — /vigilance/api/shop-violation/analysisList",
+          "purpose": "店铺违规分析与违规标签字典",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/api/shop-violation/analysisList",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "analysisOverview",
+          "module": "shopViolation",
+          "file": "shopViolation.js",
+          "method": "GET",
+          "path": "/vigilance/api/shop-violation/analysisOverview",
+          "summary": "analysisOverview — /vigilance/api/shop-violation/analysisOverview",
+          "purpose": "店铺违规分析与违规标签字典",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/api/shop-violation/analysisOverview",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "getById",
+          "module": "shopViolation",
+          "file": "shopViolation.js",
+          "method": "GET",
+          "path": "/vigilance/api/shop-violation/${id}",
+          "summary": "getById — /vigilance/api/shop-violation/${id}",
+          "purpose": "店铺违规分析与违规标签字典",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/api/shop-violation/${id}",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "filterOptions",
+          "module": "shopViolation",
+          "file": "shopViolation.js",
+          "method": "GET",
+          "path": "/vigilance/api/shop-violation/filterOptions",
+          "summary": "filterOptions — /vigilance/api/shop-violation/filterOptions",
+          "purpose": "店铺违规分析与违规标签字典",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/api/shop-violation/filterOptions",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "tagEnabledList",
+          "module": "shopViolation",
+          "file": "shopViolation.js",
+          "method": "GET",
+          "path": "/customer/storeViolationTag/enabledList",
+          "summary": "tagEnabledList — /customer/storeViolationTag/enabledList",
+          "purpose": "店铺违规分析与违规标签字典",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/storeViolationTag/enabledList",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "tagResponsibles",
+          "module": "shopViolation",
+          "file": "shopViolation.js",
+          "method": "GET",
+          "path": "/customer/storeViolationTag/responsibles",
+          "summary": "tagResponsibles — /customer/storeViolationTag/responsibles",
+          "purpose": "店铺违规分析与违规标签字典",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/storeViolationTag/responsibles",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "tagSeverities",
+          "module": "shopViolation",
+          "file": "shopViolation.js",
+          "method": "GET",
+          "path": "/customer/storeViolationTag/severities",
+          "summary": "tagSeverities — /customer/storeViolationTag/severities",
+          "purpose": "店铺违规分析与违规标签字典",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/storeViolationTag/severities",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        }
+      ]
+    },
+    {
+      "file": "storeData.js",
+      "purpose": "店铺汇总报表（statement 维度）",
+      "apiCount": 1,
+      "apis": [
+        {
+          "name": "getShopSummaryData",
+          "module": "storeData",
+          "file": "storeData.js",
+          "method": "POST",
+          "path": "/statement/userStoreData/listByShop",
+          "summary": "getShopSummaryData — /statement/userStoreData/listByShop",
+          "purpose": "店铺汇总报表（statement 维度）",
+          "inputLocation": "body",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "POST",
+            "path": "/statement/userStoreData/listByShop",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "file": "userStoreDataAss.js",
+      "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+      "apiCount": 34,
+      "apis": [
+        {
+          "name": "getSupplierList",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/platform/supplier/simpleList",
+          "summary": "getSupplierList — /platform/supplier/simpleList",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/platform/supplier/simpleList",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "getProjectList",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/platform/project/projectListV1",
+          "summary": "getProjectList — /platform/project/projectListV1",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/platform/project/projectListV1",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "getProjectOptionsFast",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/platform/project/projectOptionsFast",
+          "summary": "getProjectOptionsFast — /platform/project/projectOptionsFast",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/platform/project/projectOptionsFast",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "getPlatformList",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/customer/userStoreData/platformList",
+          "summary": "getPlatformList — /customer/userStoreData/platformList",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/userStoreData/platformList",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getShopList",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/customer/userStoreData/shopList",
+          "summary": "getShopList — /customer/userStoreData/shopList",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/userStoreData/shopList",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getShopOptionsFast",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/customer/userStoreData/shopOptionsFast",
+          "summary": "getShopOptionsFast — /customer/userStoreData/shopOptionsFast",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/userStoreData/shopOptionsFast",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getCustomerStoreList",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/customer/supplierStore/list",
+          "summary": "getCustomerStoreList — /customer/supplierStore/list",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/supplierStore/list",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "getUserList",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/customer/userStoreData/userList",
+          "summary": "getUserList — /customer/userStoreData/userList",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/userStoreData/userList",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getProjectUserBasicList",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/platform/projectUser/listProjectUserBasic",
+          "summary": "getProjectUserBasicList — /platform/projectUser/listProjectUserBasic",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/platform/projectUser/listProjectUserBasic",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "clearSupplierAuthCache",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/customer/userStoreData/clearSupplierAuthCache",
+          "summary": "clearSupplierAuthCache — /customer/userStoreData/clearSupplierAuthCache",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/userStoreData/clearSupplierAuthCache",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getOverviewData",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "POST",
+          "path": "/customer/userStoreData/overviewData",
+          "summary": "getOverviewData — /customer/userStoreData/overviewData",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "POST",
+            "path": "/customer/userStoreData/overviewData",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getCustomerDailyAggList",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "POST",
+          "path": "/customer/userStoreData/customerDailyAggList",
+          "summary": "getCustomerDailyAggList — /customer/userStoreData/customerDailyAggList",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "body",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "POST",
+            "path": "/customer/userStoreData/customerDailyAggList",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getCustomerDailyAggListFromFlat",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "POST",
+          "path": "/customer/userStoreData/customerDailyAggListFromFlat",
+          "summary": "getCustomerDailyAggListFromFlat — /customer/userStoreData/customerDailyAggListFromFlat",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "body",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "POST",
+            "path": "/customer/userStoreData/customerDailyAggListFromFlat",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getCustomerDailyAggMetricDetail",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "POST",
+          "path": "/customer/userStoreData/customerDailyAggMetricDetail",
+          "summary": "getCustomerDailyAggMetricDetail — /customer/userStoreData/customerDailyAggMetricDetail",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "body",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "POST",
+            "path": "/customer/userStoreData/customerDailyAggMetricDetail",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getLatestDataDate",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/customer/userStoreData/getLatestData",
+          "summary": "getLatestDataDate — /customer/userStoreData/getLatestData",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/userStoreData/getLatestData",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "exportStoreExcelForDatum",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/customer/storeData/exportStoreExcelForDatum",
+          "summary": "exportStoreExcelForDatum — /customer/storeData/exportStoreExcelForDatum",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "Blob 文件流",
+          "isDownload": true,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/storeData/exportStoreExcelForDatum",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "exportCustomerProjectStat",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/customer/storeData/exportCustomerProjectStat",
+          "summary": "exportCustomerProjectStat — /customer/storeData/exportCustomerProjectStat",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "Blob 文件流",
+          "isDownload": true,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/storeData/exportCustomerProjectStat",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "aggregatedMetricsWithDetails",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/customer/userStoreData/aggregatedMetricsWithDetails",
+          "summary": "aggregatedMetricsWithDetails — /customer/userStoreData/aggregatedMetricsWithDetails",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/userStoreData/aggregatedMetricsWithDetails",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "aggregatedMetricsWithDetailsByPlatform",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/customer/userStoreData/aggregatedMetricsWithDetailsByPlatform",
+          "summary": "aggregatedMetricsWithDetailsByPlatform — /customer/userStoreData/aggregatedMetricsWithDetailsByPlatform",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/userStoreData/aggregatedMetricsWithDetailsByPlatform",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "aggregatedMetricsWithDetailsFromFlat",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/customer/userStoreData/aggregatedMetricsWithDetailsFromFlat",
+          "summary": "aggregatedMetricsWithDetailsFromFlat — /customer/userStoreData/aggregatedMetricsWithDetailsFromFlat",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/userStoreData/aggregatedMetricsWithDetailsFromFlat",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "metricSourceDetails",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/customer/userStoreData/metricSourceDetails",
+          "summary": "metricSourceDetails — /customer/userStoreData/metricSourceDetails",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/userStoreData/metricSourceDetails",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getAgentShopMetrics",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/customer/userStoreData/agentShopMetrics",
+          "summary": "getAgentShopMetrics — /customer/userStoreData/agentShopMetrics",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/userStoreData/agentShopMetrics",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "agentShopMetricsFromFlat",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/customer/userStoreData/agentShopMetricsFromFlat",
+          "summary": "agentShopMetricsFromFlat — /customer/userStoreData/agentShopMetricsFromFlat",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/userStoreData/agentShopMetricsFromFlat",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getUserShopList",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/customer/userStoreData/userShopList",
+          "summary": "getUserShopList — /customer/userStoreData/userShopList",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/userStoreData/userShopList",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getAgentShopDailyDetails",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/customer/userStoreData/agentShopDailyDetails",
+          "summary": "getAgentShopDailyDetails — /customer/userStoreData/agentShopDailyDetails",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/userStoreData/agentShopDailyDetails",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "listProjectDailyAvgConsult",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/customer/storeData/listProjectDailyAvgConsult",
+          "summary": "listProjectDailyAvgConsult — /customer/storeData/listProjectDailyAvgConsult",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/storeData/listProjectDailyAvgConsult",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getProjectDailyAvgConsultDetail",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/customer/storeData/getProjectDailyAvgConsultDetail",
+          "summary": "getProjectDailyAvgConsultDetail — /customer/storeData/getProjectDailyAvgConsultDetail",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/storeData/getProjectDailyAvgConsultDetail",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "listPersonDailyAvgConsult",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/customer/storeData/listPersonDailyAvgConsult",
+          "summary": "listPersonDailyAvgConsult — /customer/storeData/listPersonDailyAvgConsult",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/storeData/listPersonDailyAvgConsult",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getPersonDailyAvgDetail",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/customer/storeData/getPersonDailyAvgDetail",
+          "summary": "getPersonDailyAvgDetail — /customer/storeData/getPersonDailyAvgDetail",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/storeData/getPersonDailyAvgDetail",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "exportPersonDailyAvgDetail",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/customer/storeData/exportPersonDailyAvgDetail",
+          "summary": "exportPersonDailyAvgDetail — /customer/storeData/exportPersonDailyAvgDetail",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "Blob 文件流",
+          "isDownload": true,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/storeData/exportPersonDailyAvgDetail",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "exportProjectAvgConsultCompare",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/customer/storeData/exportProjectAvgConsultCompare",
+          "summary": "exportProjectAvgConsultCompare — /customer/storeData/exportProjectAvgConsultCompare",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/storeData/exportProjectAvgConsultCompare",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "queryQualificationByCustomerOrProject",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/customer/storeDataQualificationStandardAndConfirmation/queryByCustomerIdOrProjectId",
+          "summary": "queryQualificationByCustomerOrProject — /customer/storeDataQualificationStandardAndConfirmation/queryByCustomerIdOrProjectId",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "Blob 文件流",
+          "isDownload": true,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/storeDataQualificationStandardAndConfirmation/queryByCustomerIdOrProjectId",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "listProjectMetricBaseline",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/customer/storeData/listProjectMetricBaseline",
+          "summary": "listProjectMetricBaseline — /customer/storeData/listProjectMetricBaseline",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/storeData/listProjectMetricBaseline",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        },
+        {
+          "name": "getProjectMetricBaselineDetail",
+          "module": "userStoreDataAss",
+          "file": "userStoreDataAss.js",
+          "method": "GET",
+          "path": "/customer/storeData/getProjectMetricBaselineDetail",
+          "summary": "getProjectMetricBaselineDetail — /customer/storeData/getProjectMetricBaselineDetail",
+          "purpose": "饷数核心：客服店铺业务数据、日均指标、导出、合格标准",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/storeData/getProjectMetricBaselineDetail",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "supplierId": 1436,
+              "projectId": 1001,
+              "startDate": "2026-11-01",
+              "endDate": "2026-11-30"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "file": "warningApi.js",
+      "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+      "apiCount": 32,
+      "apis": [
+        {
+          "name": "getWarningTypePendingCount",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "GET",
+          "path": "/vigilance/supplierWarning/getWarningTypePendingCount",
+          "summary": "getWarningTypePendingCount — /vigilance/supplierWarning/getWarningTypePendingCount",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/supplierWarning/getWarningTypePendingCount",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "getWarningOverview",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "GET",
+          "path": "/vigilance/supplierWarning/getWarningOverview",
+          "summary": "getWarningOverview — /vigilance/supplierWarning/getWarningOverview",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/supplierWarning/getWarningOverview",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "getWarningListPageByType",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "GET",
+          "path": "/vigilance/supplierWarning/getWarningListPageByType",
+          "summary": "getWarningListPageByType — /vigilance/supplierWarning/getWarningListPageByType",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/supplierWarning/getWarningListPageByType",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "listWarning",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "GET",
+          "path": "/vigilance/supplierWarning/list",
+          "summary": "listWarning — /vigilance/supplierWarning/list",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/supplierWarning/list",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "listBadReviewByCs",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "GET",
+          "path": "/vigilance/supplierWarning/listBadReviewByCs",
+          "summary": "listBadReviewByCs — /vigilance/supplierWarning/listBadReviewByCs",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/supplierWarning/listBadReviewByCs",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "listChatCheckByCs",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "GET",
+          "path": "/vigilance/supplierWarning/listChatCheckByCs",
+          "summary": "listChatCheckByCs — /vigilance/supplierWarning/listChatCheckByCs",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/supplierWarning/listChatCheckByCs",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "listReceptionByCs",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "GET",
+          "path": "/vigilance/supplierWarning/listReceptionByCs",
+          "summary": "listReceptionByCs — /vigilance/supplierWarning/listReceptionByCs",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/supplierWarning/listReceptionByCs",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "qcChatAnalysisBoard",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "GET",
+          "path": "/vigilance/supplierWarning/qcChatAnalysisBoard",
+          "summary": "qcChatAnalysisBoard — /vigilance/supplierWarning/qcChatAnalysisBoard",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/supplierWarning/qcChatAnalysisBoard",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "qcChatAnalysisWarnings",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "GET",
+          "path": "/vigilance/supplierWarning/qcChatAnalysisWarnings",
+          "summary": "qcChatAnalysisWarnings — /vigilance/supplierWarning/qcChatAnalysisWarnings",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/supplierWarning/qcChatAnalysisWarnings",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "qcChatAnalysisOverview",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "GET",
+          "path": "/vigilance/supplierWarning/qcChatAnalysisOverview",
+          "summary": "qcChatAnalysisOverview — /vigilance/supplierWarning/qcChatAnalysisOverview",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/supplierWarning/qcChatAnalysisOverview",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "updateWarningStatus",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "GET",
+          "path": "/vigilance/supplierWarning/updateStatus",
+          "summary": "updateWarningStatus — /vigilance/supplierWarning/updateStatus",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/supplierWarning/updateStatus",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "batchUpdateStatus",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "POST",
+          "path": "/vigilance/supplierWarning/batchUpdateStatus",
+          "summary": "batchUpdateStatus — /vigilance/supplierWarning/batchUpdateStatus",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "body",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "POST",
+            "path": "/vigilance/supplierWarning/batchUpdateStatus",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {}
+          }
+        },
+        {
+          "name": "setFlag",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "POST",
+          "path": "/vigilance/supplierWarning/setFlag",
+          "summary": "setFlag — /vigilance/supplierWarning/setFlag",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "body",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "POST",
+            "path": "/vigilance/supplierWarning/setFlag",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {}
+          }
+        },
+        {
+          "name": "getWarningTypes",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "POST",
+          "path": "/vigilance/supplierWarning/getWarningTypes",
+          "summary": "getWarningTypes — /vigilance/supplierWarning/getWarningTypes",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "body",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "POST",
+            "path": "/vigilance/supplierWarning/getWarningTypes",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {}
+          }
+        },
+        {
+          "name": "getWarningStatistics",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "GET",
+          "path": "/vigilance/supplierWarning/statistics",
+          "summary": "getWarningStatistics — /vigilance/supplierWarning/statistics",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/supplierWarning/statistics",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "exportWarning",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "GET",
+          "path": "/vigilance/supplierWarning/export",
+          "summary": "exportWarning — /vigilance/supplierWarning/export",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "Blob 文件流",
+          "isDownload": true,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/supplierWarning/export",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "exportMultiDimStats",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "POST",
+          "path": "/vigilance/supplierWarning/exportMultiDimStats",
+          "summary": "exportMultiDimStats — /vigilance/supplierWarning/exportMultiDimStats",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "body",
+          "paramsDoc": [],
+          "returns": "Blob 文件流",
+          "isDownload": true,
+          "exampleRequest": {
+            "method": "POST",
+            "path": "/vigilance/supplierWarning/exportMultiDimStats",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {}
+          }
+        },
+        {
+          "name": "queryMultiDimStats",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "POST",
+          "path": "/vigilance/supplierWarning/multiDimStats",
+          "summary": "queryMultiDimStats — /vigilance/supplierWarning/multiDimStats",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "body",
+          "paramsDoc": [],
+          "returns": "Blob 文件流",
+          "isDownload": true,
+          "exampleRequest": {
+            "method": "POST",
+            "path": "/vigilance/supplierWarning/multiDimStats",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {}
+          }
+        },
+        {
+          "name": "getWarningDetail",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "POST",
+          "path": "/vigilance/supplierWarning/detail/${warningId}",
+          "summary": "getWarningDetail — /vigilance/supplierWarning/detail/${warningId}",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "body",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "POST",
+            "path": "/vigilance/supplierWarning/detail/${warningId}",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {}
+          }
+        },
+        {
+          "name": "getRelatedContext",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "GET",
+          "path": "/vigilance/supplierWarning/relatedContext/${warningId}",
+          "summary": "getRelatedContext — /vigilance/supplierWarning/relatedContext/${warningId}",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/supplierWarning/relatedContext/${warningId}",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "getChatCheckPeerSessions",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "GET",
+          "path": "/vigilance/supplierWarning/chatCheckPeerSessions",
+          "summary": "getChatCheckPeerSessions — /vigilance/supplierWarning/chatCheckPeerSessions",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/supplierWarning/chatCheckPeerSessions",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "getBadReviewPeerSessions",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "GET",
+          "path": "/vigilance/supplierWarning/badReviewPeerSessions",
+          "summary": "getBadReviewPeerSessions — /vigilance/supplierWarning/badReviewPeerSessions",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/supplierWarning/badReviewPeerSessions",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "getWarningById",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "GET",
+          "path": "/vigilance/api/warning/${id}",
+          "summary": "getWarningById — /vigilance/api/warning/${id}",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/api/warning/${id}",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "getWarningChatOpen",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "GET",
+          "path": "/vigilance/api/warning/${id}/chatOpen",
+          "summary": "getWarningChatOpen — /vigilance/api/warning/${id}/chatOpen",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/api/warning/${id}/chatOpen",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "getWarningTypeGroupByStatus",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "GET",
+          "path": "/vigilance/supplierWarning/getWarningTypeGroupByStatus",
+          "summary": "getWarningTypeGroupByStatus — /vigilance/supplierWarning/getWarningTypeGroupByStatus",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/supplierWarning/getWarningTypeGroupByStatus",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "getWarningTypeStatusCount",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "GET",
+          "path": "/vigilance/supplierWarning/getWarningTypeStatusCount",
+          "summary": "getWarningTypeStatusCount — /vigilance/supplierWarning/getWarningTypeStatusCount",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/supplierWarning/getWarningTypeStatusCount",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "getWarningTypeGroupByStatusFast",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "GET",
+          "path": "/vigilance/supplierWarning/getWarningTypeGroupByStatusFast",
+          "summary": "getWarningTypeGroupByStatusFast — /vigilance/supplierWarning/getWarningTypeGroupByStatusFast",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/supplierWarning/getWarningTypeGroupByStatusFast",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "getWarningTicketFlow",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "GET",
+          "path": "/vigilance/api/warningTicket/flow/${warningId}",
+          "summary": "getWarningTicketFlow — /vigilance/api/warningTicket/flow/${warningId}",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/api/warningTicket/flow/${warningId}",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "getWarningTicketCandidates",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "GET",
+          "path": "/vigilance/api/warningTicket/candidates",
+          "summary": "getWarningTicketCandidates — /vigilance/api/warningTicket/candidates",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/api/warningTicket/candidates",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        },
+        {
+          "name": "processWarningTicket",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "POST",
+          "path": "/vigilance/api/warningTicket/process",
+          "summary": "processWarningTicket — /vigilance/api/warningTicket/process",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "body",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "POST",
+            "path": "/vigilance/api/warningTicket/process",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {}
+          }
+        },
+        {
+          "name": "getMyPendingWarnings",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "POST",
+          "path": "/vigilance/api/warningTicket/myPending",
+          "summary": "getMyPendingWarnings — /vigilance/api/warningTicket/myPending",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "body",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "POST",
+            "path": "/vigilance/api/warningTicket/myPending",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "body": {}
+          }
+        },
+        {
+          "name": "getMyPendingCount",
+          "module": "warningApi",
+          "file": "warningApi.js",
+          "method": "GET",
+          "path": "/vigilance/api/warningTicket/myPendingCount",
+          "summary": "getMyPendingCount — /vigilance/api/warningTicket/myPendingCount",
+          "purpose": "预警中心：工单列表/处理/统计/导出/流转",
+          "inputLocation": "query",
+          "paramsDoc": [],
+          "returns": "AjaxResult / TableDataInfo / R",
+          "isDownload": false,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/api/warningTicket/myPendingCount",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {}
+          }
+        }
+      ]
+    },
+    {
+      "file": "projectRawSetExport.md",
+      "purpose": "项目维度原始数据 SET 全量导出（Excel 多 Sheet，不聚合不截断；用于海量分析）",
+      "apiCount": 8,
+      "apis": [
+        {
+          "name": "exportProjectShopRatingSet",
+          "module": "projectRawSetExport",
+          "file": "shopRating.js",
+          "docFile": "C:\\饷数的API大全\\项目店铺评分SET导出接口说明.md",
+          "method": "GET",
+          "path": "/customer/shopRatingData/exportProjectShopRatingSet",
+          "summary": "项目店铺评分SET导出 — /customer/shopRatingData/exportProjectShopRatingSet",
+          "purpose": "【项目原始SET】店铺评分全量导出。服务 wecan-customer。对应饷数页「店铺评分管理」。按项目+业务日导出全部店铺信息与全部评分类型/明细（每种评分类型独立 Sheet），不遗漏、不聚合。必填 projectId/startDate/endDate；可选 supplierId。响应 Excel .xlsx 文件流。跨度最多 400 天。",
+          "inputLocation": "query",
+          "paramsDoc": [
+            { "name": "projectId", "required": true, "type": "Long", "desc": "项目 ID" },
+            { "name": "startDate", "required": true, "type": "String", "desc": "业务日起 yyyy-MM-dd" },
+            { "name": "endDate", "required": true, "type": "String", "desc": "业务日止（含当天）；跨度最多 400 天" },
+            { "name": "supplierId", "required": false, "type": "Long", "desc": "客户 ID，用于主数据补齐" }
+          ],
+          "returns": "Blob 文件流（Excel .xlsx 多 Sheet SET）",
+          "isDownload": true,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/shopRatingData/exportProjectShopRatingSet",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "projectId": 79,
+              "supplierId": 10086,
+              "startDate": "2024-09-01",
+              "endDate": "2024-11-26"
+            }
+          }
+        },
+        {
+          "name": "exportProjectReceptionMetricConfigRelationSet",
+          "module": "projectRawSetExport",
+          "file": "userStoreDataAss.js",
+          "docFile": "C:\\饷数的API大全\\项目接待指标配置关系SET导出接口说明.md",
+          "method": "GET",
+          "path": "/customer/storeData/exportProjectReceptionMetricConfigRelationSet",
+          "summary": "项目接待指标配置关系SET导出 — /customer/storeData/exportProjectReceptionMetricConfigRelationSet",
+          "purpose": "【项目原始SET】接待指标配置关系全量导出。服务 wecan-customer。导出「接待数据统计」背后的中间配置：枚举全量 + 项目下全部店铺 + 全部合格标准确认行，不裁剪、不聚合、不遗漏。仅需 projectId。响应 Excel .xlsx 文件流。",
+          "inputLocation": "query",
+          "paramsDoc": [
+            { "name": "projectId", "required": true, "type": "Long", "desc": "项目 ID" }
+          ],
+          "returns": "Blob 文件流（Excel .xlsx）",
+          "isDownload": true,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/storeData/exportProjectReceptionMetricConfigRelationSet",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "projectId": 79
+            }
+          }
+        },
+        {
+          "name": "exportProjectAttendanceSet",
+          "module": "projectRawSetExport",
+          "file": "workAttendance.js",
+          "docFile": "C:\\饷数的API大全\\项目考勤打卡SET导出接口说明.md",
+          "method": "GET",
+          "path": "/platform/attendance/exportProjectAttendanceSet",
+          "summary": "项目考勤打卡SET导出 — /platform/attendance/exportProjectAttendanceSet",
+          "purpose": "【项目原始SET】考勤打卡全量导出。服务 wecan-platform。从 wc_project_attendance_record 扒全量原始打卡（上线/下线/请假/休假、补卡、人脸等），客户/项目/项目经理/人（含手机）/打卡完整字段一个不落；多 Sheet 带样式。必填 projectId/startDate/endDate；可选 userId（空=项目下全部打卡人）。响应 Excel .xlsx。跨度最多 400 天。",
+          "inputLocation": "query",
+          "paramsDoc": [
+            { "name": "projectId", "required": true, "type": "Long", "desc": "项目 ID" },
+            { "name": "startDate", "required": true, "type": "String", "desc": "打卡日起 yyyy-MM-dd（clock_time≥当日00:00:00）" },
+            { "name": "endDate", "required": true, "type": "String", "desc": "打卡日止（≤当日23:59:59）；跨度最多 400 天" },
+            { "name": "userId", "required": false, "type": "Long", "desc": "只导某一用户；空=项目下全部打卡人" }
+          ],
+          "returns": "Blob 文件流（Excel .xlsx 多 Sheet，带样式）",
+          "isDownload": true,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/platform/attendance/exportProjectAttendanceSet",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "projectId": 79,
+              "startDate": "2026-09-01",
+              "endDate": "2026-11-26"
+            }
+          }
+        },
+        {
+          "name": "exportProjectChatQcSet",
+          "module": "projectRawSetExport",
+          "file": "warningApi.js",
+          "docFile": "C:\\饷数的API大全\\项目聊天质检SET导出接口说明.md",
+          "method": "GET",
+          "path": "/vigilance/supplierWarning/exportProjectChatQcSet",
+          "summary": "项目聊天质检SET导出 — /vigilance/supplierWarning/exportProjectChatQcSet",
+          "purpose": "【项目原始SET】聊天质检原始全量导出。服务 wecan-vigilance。对应饷数页「聊天质检分析」；与看板 qcChatAnalysisBoard 同源（warning_type=7）；不做 3000 行截断；会话 JSON / 质检结果 JSON / 标签全落列。必填 projectId/startDate/endDate；可选 supplierId、supplierStoreId。响应 Excel .xlsx 多 Sheet。",
+          "inputLocation": "query",
+          "paramsDoc": [
+            { "name": "projectId", "required": true, "type": "Long", "desc": "项目 ID" },
+            { "name": "startDate", "required": true, "type": "String", "desc": "起 yyyy-MM-dd（按预警 create_time，日则 00:00:00）" },
+            { "name": "endDate", "required": true, "type": "String", "desc": "止 yyyy-MM-dd（日则 23:59:59）" },
+            { "name": "supplierId", "required": false, "type": "Long", "desc": "客户 ID" },
+            { "name": "supplierStoreId", "required": false, "type": "Long", "desc": "只导某一店铺" }
+          ],
+          "returns": "Blob 文件流（Excel .xlsx 多 Sheet）",
+          "isDownload": true,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/supplierWarning/exportProjectChatQcSet",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "projectId": 79,
+              "supplierId": 10086,
+              "startDate": "2026-09-01",
+              "endDate": "2026-11-26"
+            }
+          }
+        },
+        {
+          "name": "exportProjectWorkforceSet",
+          "module": "projectRawSetExport",
+          "file": "projectWorkforce.js",
+          "docFile": "C:\\饷数的API大全\\项目排班SET导出接口说明.md",
+          "method": "GET",
+          "path": "/customer/projectWorkforce/exportProjectWorkforceSet",
+          "summary": "项目排班SET导出 — /customer/projectWorkforce/exportProjectWorkforceSet",
+          "purpose": "【项目原始SET】排班全量明细直下。服务 wecan-customer。数据源 Mongo project_workforce + 班次字典/默认时段；含客服日班次/工时/班次配置及人员手机号等；相对人员分析导出（大文件中心）本接口为原始全量明细。必填 projectId/startDate/endDate；可选 supplierId、userId（空=全部有排班客服）。响应 Excel .xlsx 多 Sheet（带样式）。跨度最多 400 天。",
+          "inputLocation": "query",
+          "paramsDoc": [
+            { "name": "projectId", "required": true, "type": "Long", "desc": "项目 ID" },
+            { "name": "startDate", "required": true, "type": "String", "desc": "起 yyyy-MM-dd" },
+            { "name": "endDate", "required": true, "type": "String", "desc": "止；跨度最多 400 天" },
+            { "name": "supplierId", "required": false, "type": "Long", "desc": "客户 ID（写入列；不传则从项目反查）" },
+            { "name": "userId", "required": false, "type": "Long", "desc": "只导某一客服；空=项目下全部有排班客服" }
+          ],
+          "returns": "Blob 文件流（Excel .xlsx 多 Sheet，带样式）",
+          "isDownload": true,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/projectWorkforce/exportProjectWorkforceSet",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "projectId": 79,
+              "supplierId": 10086,
+              "startDate": "2026-09-01",
+              "endDate": "2026-11-26"
+            }
+          }
+        },
+        {
+          "name": "exportProjectPerCapitaReceptionSet",
+          "module": "projectRawSetExport",
+          "file": "userStoreDataAss.js",
+          "docFile": "C:\\饷数的API大全\\项目人均接待SET导出接口说明.md",
+          "method": "GET",
+          "path": "/customer/storeData/exportProjectPerCapitaReceptionSet",
+          "summary": "项目人均接待SET导出 — /customer/storeData/exportProjectPerCapitaReceptionSet",
+          "purpose": "【项目原始SET】项目人均接待全量导出。服务 wecan-customer。对应饷数页「项目人均接待」；与 listProjectDailyAvgConsult 同源落库；七指标全导出；项目/店铺/人/项目经理齐全；结算证据标明各平台原始属性如何混成统一指标；缺客服明细时可从 daily_project_quality_checks 重建。必填 projectId/startDate/endDate；可选 supplierId、dataPeriodType(1日/2周/3月，默认1)、rebuildDetail(默认true)。响应 Excel .xlsx。跨度最多 400 天。",
+          "inputLocation": "query",
+          "paramsDoc": [
+            { "name": "projectId", "required": true, "type": "Long", "desc": "项目 ID" },
+            { "name": "startDate", "required": true, "type": "String", "desc": "业务日起 yyyy-MM-dd" },
+            { "name": "endDate", "required": true, "type": "String", "desc": "业务日止；跨度最多 400 天" },
+            { "name": "supplierId", "required": false, "type": "Long", "desc": "客户 ID；不传从项目主数据反查" },
+            { "name": "dataPeriodType", "required": false, "type": "Integer", "desc": "1 日 / 2 周 / 3 月；默认 1" },
+            { "name": "rebuildDetail", "required": false, "type": "Boolean", "desc": "缺客服/店铺/结算证据时是否从源表重建；默认 true" }
+          ],
+          "returns": "Blob 文件流（Excel .xlsx 多 Sheet）",
+          "isDownload": true,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/storeData/exportProjectPerCapitaReceptionSet",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "projectId": 79,
+              "startDate": "2026-09-01",
+              "endDate": "2026-11-26",
+              "dataPeriodType": 1,
+              "rebuildDetail": true
+            }
+          }
+        },
+        {
+          "name": "exportProjectRawSet",
+          "module": "projectRawSetExport",
+          "file": "warningApi.js",
+          "docFile": "C:\\饷数的API大全\\项目预警原始SET导出接口说明.md",
+          "method": "GET",
+          "path": "/vigilance/supplierWarning/exportProjectRawSet",
+          "summary": "项目预警原始SET导出 — /vigilance/supplierWarning/exportProjectRawSet",
+          "purpose": "【项目原始SET】全量预警原始数据导出。服务 wecan-vigilance。主表 + 扩展表全字段 + 主数据名称补齐；按预警类型分 Sheet，另含流转日志；不做聚合/统计/二次加工。必填 projectId；可选 startTime/endTime（按 wc_warning.warning_time，不传则该项目历史全量）。响应 Excel .xlsx 文件流。",
+          "inputLocation": "query",
+          "paramsDoc": [
+            { "name": "projectId", "required": true, "type": "Long", "desc": "项目 ID" },
+            { "name": "startTime", "required": false, "type": "String", "desc": "按 warning_time 起；yyyy-MM-dd 或 yyyy-MM-dd HH:mm:ss" },
+            { "name": "endTime", "required": false, "type": "String", "desc": "按 warning_time 止；仅日期时取当日 23:59:59；不传=历史全量" }
+          ],
+          "returns": "Blob 文件流（Excel .xlsx，Content-Disposition: attachment）",
+          "isDownload": true,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/vigilance/supplierWarning/exportProjectRawSet",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "projectId": 12345,
+              "startTime": "2026-01-01",
+              "endTime": "2026-03-31"
+            }
+          }
+        },
+        {
+          "name": "exportProjectRawStoreSet",
+          "module": "projectRawSetExport",
+          "file": "userStoreDataAss.js",
+          "docFile": "C:\\饷数的API大全\\项目原始店铺数据SET导出接口说明.md",
+          "method": "GET",
+          "path": "/customer/storeData/exportProjectRawStoreSet",
+          "summary": "项目原始店铺数据SET导出 — /customer/storeData/exportProjectRawStoreSet",
+          "purpose": "【项目原始SET】原始接待/店铺数据全量导出。服务 wecan-customer。对应饷数页「原始接待数据」（xx平台-原始店铺数据）；数据源与列表页一致：Mongo daily_project_quality_checks（同 customerDailyAggList），不是各平台 store_*_series。必填 projectId/startDate/endDate；可选 supplierId、dataPeriodType、supplierStoreId、platformCategoryStatus（空=全部平台各一张 Sheet）。响应 Excel .xlsx。跨度最多 400 天。",
+          "inputLocation": "query",
+          "paramsDoc": [
+            { "name": "projectId", "required": true, "type": "Long", "desc": "项目 ID" },
+            { "name": "startDate", "required": true, "type": "String", "desc": "业务日起 yyyy-MM-dd" },
+            { "name": "endDate", "required": true, "type": "String", "desc": "业务日止；跨度最多 400 天" },
+            { "name": "supplierId", "required": false, "type": "Long", "desc": "客户 ID；不传则从项目主数据反查" },
+            { "name": "dataPeriodType", "required": false, "type": "Integer", "desc": "1 日 / 2 周 / 3 月；默认 1" },
+            { "name": "supplierStoreId", "required": false, "type": "Long", "desc": "只导某一店铺" },
+            { "name": "platformCategoryStatus", "required": false, "type": "Integer", "desc": "只导某一平台；空=该项目下全部平台各一张 Sheet" }
+          ],
+          "returns": "Blob 文件流（Excel .xlsx 多 Sheet）",
+          "isDownload": true,
+          "exampleRequest": {
+            "method": "GET",
+            "path": "/customer/storeData/exportProjectRawStoreSet",
+            "headers": {
+              "Authorization": "Bearer <token>",
+              "Content-Type": "application/json"
+            },
+            "query": {
+              "projectId": 79,
+              "supplierId": 10086,
+              "startDate": "2026-09-01",
+              "endDate": "2026-11-26",
+              "dataPeriodType": 1
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
