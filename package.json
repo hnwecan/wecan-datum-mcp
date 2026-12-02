@@ -1,7 +1,11 @@
 {
-  "name": "feeshine-datum-workbuddy-mcp",
+  "name": "wecan-datum-mcp",
   "version": "1.0.0",
-  "description": "饷数 feeshinedatum API MCP for WorkBuddy（零依赖，Node >= 18）",
+  "description": "饷数 / feeshinedatum API MCP（Cursor & WorkBuddy，零依赖，Node >= 18）",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hnwecan/wecan-datum-mcp.git"
+  },
   "type": "module",
   "bin": {
     "feeshine-datum-mcp": "./src/server.js"
